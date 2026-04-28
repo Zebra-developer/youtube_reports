@@ -26,14 +26,14 @@ CLI-приложение для анализа метрик YouTube-видео �
 Проект построен так, чтобы легко добавлять новые отчёты через registry.
 
 app/
-    main.py
-    cli.py
-    csv_reader.py
-    models.py
-    reports/
-        base.py
-        clickbait.py
-        registry.py
+-----main.py
+-----cli.py
+-----csv_reader.py
+-----models.py
+-----reports/
+------------base.py
+------------clickbait.py
+------------registry.py
 tests/
 sample_data/
 
